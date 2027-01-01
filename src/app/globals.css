@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --bg-light: #F4F4F4;
+  --bg-card: #E8E8E8;
+  --bg-charcoal: #121212;
+  --bg-obsidian: #0B0B0B;
+  --text-dark: #121212;
+  --text-muted: #666666;
+  --accent-red: #FF1A1A;
+  --border-light: #DCDCDC;
+  --border-dark: #262626;
+}
+
+@theme inline {
+  --color-charcoal: #121212;
+  --color-offwhite: #F4F4F4;
+  --color-studio: #E8E8E8;
+  --color-electric: #FF1A1A;
+  --font-display: var(--font-anton), var(--font-cairo), "Impact", sans-serif;
+  --font-condensed: var(--font-barlow-condensed), var(--font-cairo), sans-serif;
+  --font-sans: var(--font-inter), var(--font-cairo), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), var(--font-cairo), monospace;
+  --font-marker: var(--font-permanent-marker), var(--font-cairo), cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F4F4F4;
+  color: #121212;
+  font-family: var(--font-inter), var(--font-cairo), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[lang="ar"] body {
+  font-family: var(--font-cairo), var(--font-inter), system-ui, sans-serif;
+}
+
+/* Brutalist sharp edges & custom typography classes */
+.font-display-block {
+  font-family: var(--font-anton), var(--font-cairo), "Impact", sans-serif;
+  letter-spacing: -0.02em;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+html[lang="ar"] .font-display-block {
+  font-family: var(--font-cairo), var(--font-anton), sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+}
+
+.font-condensed-ui {
+  font-family: var(--font-barlow-condensed), var(--font-cairo), sans-serif;
+  text-transform: uppercase;
+}
+
+html[lang="ar"] .font-condensed-ui {
+  font-family: var(--font-cairo), sans-serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-jetbrains-mono), var(--font-cairo), monospace;
+  text-transform: uppercase;
+}
+
+html[lang="ar"] .font-mono-tech {
+  font-family: var(--font-cairo), var(--font-jetbrains-mono), sans-serif;
+  letter-spacing: 0;
+}
+
+.font-brush {
+  font-family: var(--font-permanent-marker), var(--font-cairo), cursive;
+}
