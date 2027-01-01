@@ -167,23 +167,23 @@ const NAV_TABS: NavTabConfig[] = [
     href: "/about",
     en: "ABOUT",
     ar: "عن البراند",
-    headingEn: "MOOMOO® // BRAND SYSTEM",
-    headingAr: "MOOMOO® // هوية البراند",
+    headingEn: "MOOMOO® // OUR STORE",
+    headingAr: "MOOMOO® // عن المتجر",
     items: [
       {
-        href: "/about#manifesto",
-        en: "BRAND MANIFESTO",
-        ar: "بيان ورؤية البراند",
-      },
-      {
-        href: "/about#system",
-        en: "DESIGN & TYPE ARCHITECTURE",
-        ar: "نظام التصميم والخطوط",
+        href: "/about#story",
+        en: "OUR STORY — CAIRO 2027",
+        ar: "قصتنا — القاهرة 2027",
       },
       {
         href: "/about#materials",
-        en: "480 GSM FABRIC & UTILITY",
-        ar: "خامات 480 GSM والتفاصيل",
+        en: "480 GSM FABRICS & CRAFT",
+        ar: "خامات 480 GSM والتصنيع",
+      },
+      {
+        href: "/about#store",
+        en: "SHOWROOM, SHIPPING & CARE",
+        ar: "المعرض، الشحن والاستبدال",
       },
       {
         href: "/account",
@@ -192,8 +192,8 @@ const NAV_TABS: NavTabConfig[] = [
       },
     ],
     featuredProductSlugs: ["storm-shell-jacket", "brushed-work-overshirt"],
-    ctaEn: "READ FULL STORY",
-    ctaAr: "اقرأ قصة البراند",
+    ctaEn: "ABOUT MOOMOO STORE",
+    ctaAr: "تعرف على متجر MooMoo",
   },
   {
     key: "archive",
